@@ -1,0 +1,23 @@
+{
+    "name": "power-stream/calculator",
+    "description": "Load, battery, inverter, and solar sizing calculator",
+    "type": "project",
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.5",
+        "phpstan/phpstan": "^2.1",
+        "php-cs-fixer/shim": "^3.94"
+    },
+    "autoload": {
+        "psr-4": {
+            "PowerStream\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PowerStream\\Tests\\": "tests/"
+        }
+    }
+}
